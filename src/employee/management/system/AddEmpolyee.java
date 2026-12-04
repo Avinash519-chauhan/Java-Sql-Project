@@ -151,7 +151,7 @@ public class AddEmpolyee extends JFrame implements ActionListener {
         back.setBounds(250,550,150,40);
         back.setBackground(Color.BLACK);
         back.setForeground(Color.WHITE);
-        add.addActionListener(this);
+        back.addActionListener(this);
         add(back);
 
 
@@ -173,7 +173,7 @@ public class AddEmpolyee extends JFrame implements ActionListener {
             String email = temail.getText();
             String education = (String) Boxeducation.getSelectedItem();
             String designation = tdesignation.getText();
-            String aadhar = taddress.getText();
+            String aadhar = taadhar.getText();
             String empID = tempid.getText();
 
             try{
