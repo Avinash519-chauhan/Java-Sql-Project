@@ -30,7 +30,8 @@ public class Main_class extends JFrame {
         add.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
-
+                new AddEmpolyee();
+                setVisible(false);
             }
         });
         img.add(add);
@@ -42,7 +43,8 @@ public class Main_class extends JFrame {
         view.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
-
+                new View_Employee();
+                setVisible(false);
             }
         });
         img.add(view);
